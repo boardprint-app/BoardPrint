@@ -51,7 +51,8 @@
       "../../backend/pizarra/excel_calc_worker.py": "worker/pizarra/excel_calc_worker.py"
     },
     "macOS": {
-      "signingIdentity": "-"
+      "signingIdentity": "-",
+      "hardenedRuntime": false
     },
     "windows": {
       "nsis": {

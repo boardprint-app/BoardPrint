@@ -2,7 +2,7 @@
 
 ## No longer maintained
 
-BoardPrint is **no longer maintained** and its repository is archived. v0.8.0 is the final
+BoardPrint is **no longer maintained** and its repository is archived. v0.8.1 is the final
 release: no version receives security fixes, and there is no channel to report a
 vulnerability. If you maintain a fork, publish your own security policy there.
 

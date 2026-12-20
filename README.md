@@ -7,7 +7,7 @@ pack that connects to your CAD, results go there as parametric models.
 
 *[Español](README.es.md)*
 
-> **Status: final release (v0.8.0), no longer maintained.** BoardPrint was developed until
+> **Status: final release (v0.8.1), no longer maintained.** BoardPrint was developed until
 > 22 November 2026 and the repository is archived: issues and pull requests are not answered.
 > It works end to end on Windows. The app ships without packs: you write the ones you need with
 > the SDK, or ask the agent to. The code is Apache-2.0: fork it and carry it on

@@ -7,7 +7,7 @@ un paquete que conecte con tu CAD, los resultados van allí como modelos paramé
 
 *[English](README.md)*
 
-> **Estado: versión final (v0.8.0), sin mantenimiento.** BoardPrint se desarrolló hasta el 22
+> **Estado: versión final (v0.8.1), sin mantenimiento.** BoardPrint se desarrolló hasta el 22
 > de noviembre de 2026 y el repositorio está archivado: no se contestan issues ni pull requests.
 > Funciona de punta a punta en Windows. La app llega sin paquetes: los que necesites los haces
 > con el SDK, o se los pides al agente. El código es Apache-2.0: haz un fork y continúalo
